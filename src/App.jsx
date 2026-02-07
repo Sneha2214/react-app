@@ -5,19 +5,19 @@ function App() {
 
   return (
     <div style={{ textAlign: "center", marginTop: "50px" }}>
-      <h1>React Counter App</h1>
+      <h1>React Counter Application</h1>
       <h2>Count: {count}</h2>
 
       <button onClick={() => setCount(count + 1)}>
-        Increment
+        Increments
       </button>
 
       <button onClick={() => setCount(count - 1)} style={{ marginLeft: "10px" }}>
-        Decrement
+        Decrements
       </button>
 
       <button onClick={() => setCount(0)} style={{ marginLeft: "10px" }}>
-        Reset
+        Resets
       </button>
     </div>
   );
